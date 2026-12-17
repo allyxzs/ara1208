@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 354">
+<rect width="100%" height="100%" fill="#170722"/>
+<text x="24" y="42" fill="#e879f9" font-family="sans-serif" font-size="24" font-weight="bold">ARA 1208 · Draft confidence per message (%)</text>
+<text x="24" y="86" fill="#fbeaff" font-family="sans-serif" font-size="15">M-4 · cancellation</text><rect x="210" y="68" width="494" height="22" rx="11" fill="#e879f9"/><text x="716" y="86" fill="#c4a9d4" font-family="sans-serif" font-size="14">95%</text>
+<text x="24" y="130" fill="#fbeaff" font-family="sans-serif" font-size="15">M-5 · technical</text><rect x="210" y="112" width="494" height="22" rx="11" fill="#e879f9"/><text x="716" y="130" fill="#c4a9d4" font-family="sans-serif" font-size="14">95%</text>
+<text x="24" y="174" fill="#fbeaff" font-family="sans-serif" font-size="15">M-1 · billing</text><rect x="210" y="156" width="468" height="22" rx="11" fill="#e879f9"/><text x="690" y="174" fill="#c4a9d4" font-family="sans-serif" font-size="14">90%</text>
+<text x="24" y="218" fill="#fbeaff" font-family="sans-serif" font-size="15">M-2 · password</text><rect x="210" y="200" width="468" height="22" rx="11" fill="#e879f9"/><text x="690" y="218" fill="#c4a9d4" font-family="sans-serif" font-size="14">90%</text>
+<text x="24" y="262" fill="#fbeaff" font-family="sans-serif" font-size="15">M-3 · shipping</text><rect x="210" y="244" width="468" height="22" rx="11" fill="#e879f9"/><text x="690" y="262" fill="#c4a9d4" font-family="sans-serif" font-size="14">90%</text>
+<text x="24" y="306" fill="#fbeaff" font-family="sans-serif" font-size="15">M-6 · other</text><rect x="210" y="288" width="104" height="22" rx="11" fill="#facc15"/><text x="326" y="306" fill="#c4a9d4" font-family="sans-serif" font-size="14">20%</text>
+</svg>
