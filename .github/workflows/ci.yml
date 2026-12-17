@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+      - name: Tests
+        run: |
+          chmod +x bin/ara1208
+          ./bin/ara1208 --version
+          go vet ./... && go test ./... -count=1
+      - name: Deterministic demo and example
+        run: |
+          ./bin/ara1208 demo
+          ./bin/ara1208 automate exemplo/messages.json
+      - name: Deterministic chart
+        run: |
+          ./bin/ara1208 grafico /tmp/ara1208-grafico.svg
+          diff assets/grafico.svg /tmp/ara1208-grafico.svg
