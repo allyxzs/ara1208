@@ -1,0 +1,34 @@
+{
+  "messages": [
+    {
+      "id": "M-1",
+      "channel": "email",
+      "text": "I was charged twice on my invoice this month"
+    },
+    {
+      "id": "M-2",
+      "channel": "chat",
+      "text": "Esqueci minha senha e não consigo entrar"
+    },
+    {
+      "id": "M-3",
+      "channel": "email",
+      "text": "Where is my delivery? The tracking stopped updating"
+    },
+    {
+      "id": "M-4",
+      "channel": "chat",
+      "text": "Quiero cancelar mi suscripción, por favor"
+    },
+    {
+      "id": "M-5",
+      "channel": "email",
+      "text": "The app crashes with an error when I upload a file"
+    },
+    {
+      "id": "M-6",
+      "channel": "social",
+      "text": "Vocês têm loja física em Curitiba?"
+    }
+  ]
+}
